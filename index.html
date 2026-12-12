@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Myntra Clone | Shopping</title>
+    <link rel="stylesheet" href="css/shop.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html"
+        ><img width="60" src="images/myntra_logo.webp" alt="Myntra clone"
+      /></a>
+      <nav id="nav"></nav>
+      <input
+        id="search"
+        type="search"
+        placeholder="Search products and brands"
+        aria-label="Search products"
+      /><button onclick="show('profile')">Profile</button
+      ><button onclick="show('wishlist')">
+        ♡ Wishlist <span id="wishCount"></span></button
+      ><button onclick="show('bag')">Bag <span id="bagCount"></span></button>
+    </header>
+    <main>
+      <section class="hero">
+        <small>THE STYLE EDIT</small>
+        <h1>Find your everyday style.</h1>
+        <p>Explore fashion, accessories and beauty.</p>
+        <button
+          onclick="
+            category = 'All';
+            show('shop');
+          "
+        >
+          Shop now
+        </button>
+      </section>
+      <section id="content"></section>
+    </main>
+    <footer>
+      Educational Myntra-inspired clone • Demo catalog • No real purchases
+    </footer>
+    <div id="toast" role="status"></div>
+    <script src="data/items.js"></script>
+    <script src="scripts/shop.js"></script>
+  </body>
+</html>
